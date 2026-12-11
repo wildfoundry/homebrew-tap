@@ -5,18 +5,18 @@
 class DataplicityLens < Formula
   desc "System operations toolkit for Linux and macOS"
   homepage "https://lens.dataplicity.com/"
-  version "0.3.10"
+  version "0.3.13"
   license "Apache-2.0"
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/wildfoundry/dataplicity-lens/releases/download/v0.3.10/dataplicity-lens-v0.3.10-aarch64-apple-darwin.tar.gz"
-      sha256 "9071257d8ec7986c6bc18b801f68615aa78d1c18747a6679e2d331c526dd21ad"
+      url "https://github.com/wildfoundry/dataplicity-lens/releases/download/v0.3.13/dataplicity-lens-v0.3.13-aarch64-apple-darwin.tar.gz"
+      sha256 "93ce6c905077f286275e6d77dc8d0e55119d47e03bcf694af67a0589f2a52b23"
     end
     on_intel do
-      url "https://github.com/wildfoundry/dataplicity-lens/releases/download/v0.3.10/dataplicity-lens-v0.3.10-x86_64-apple-darwin.tar.gz"
-      sha256 "7675053f3840b8e3462866f0b50c8c39d9eb3ced4a68a39cf8e0ab025f859334"
+      url "https://github.com/wildfoundry/dataplicity-lens/releases/download/v0.3.13/dataplicity-lens-v0.3.13-x86_64-apple-darwin.tar.gz"
+      sha256 "57b2ccf4afa3e73faed2468eea19ea0856ae389b2abf03bcf3da0d69b2d52869"
     end
   end
 
