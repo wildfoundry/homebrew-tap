@@ -1,9 +1,9 @@
 class DataplicityCli < Formula
   desc "Dataplicity CLI (OEM/developer workflows)"
   homepage "https://github.com/wildfoundry/dataplicity-cli"
-  url "https://github.com/wildfoundry/dataplicity-cli/releases/download/v0.2.2/dataplicity-cli-0.2.2-macos-universal2.tar.gz"
-  sha256 "8f8cf2aadc4695894f1c174dd83d5028f2502b987834349ecfa347d54b22449e"
-  version "0.2.2"
+  url "https://github.com/wildfoundry/dataplicity-cli/releases/download/v0.3.0/dataplicity-cli-0.3.0-macos-universal2.tar.gz"
+  sha256 "aba160c4d55d4cd6db817643767b99fd6a551aac8a2083dc9f8baa71276cbe42"
+  version "0.3.0"
   license "BSD-3-Clause"
 
   def install
